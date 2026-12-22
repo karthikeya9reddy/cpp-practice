@@ -31,6 +31,16 @@ In PowerShell use `-o tut66.exe` and run `.\tut66.exe`. The function-object exam
 1
 ```
 
+## Calculator regression checks
+
+From the repository root, run the [calculator smoke script](tests/calculator-smoke.sh) in Bash (Git Bash or WSL on Windows):
+
+```bash
+bash tests/calculator-smoke.sh
+```
+
+The script compiles the console calculator in a temporary folder and checks four arithmetic operations plus invalid numeric input, missing/invalid operators and division by zero. Errors return a nonzero exit status instead of producing an invalid result.
+
 ## Revision approach
 
 Predict the output before running each example. Change one input, test an edge case and explain the result. Start with [tut1.cpp](concepts%20in%20c%2B%2B/tut1.cpp), then progress through the numbered lessons. Some older examples intentionally illustrate simple beginner approaches; they are exercises rather than production-quality programs. The bank simulation is fictional and should never be used with real credentials or money.
